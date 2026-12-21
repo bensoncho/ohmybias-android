@@ -64,8 +64,8 @@ object ToolbarItems {
         // 33 = 浮動鍵盤開關：浮動中顯示「停回底部」圖示，否則「浮出」圖示（切換時整組 view 重建）
         33 -> Item(id, "", "浮動鍵盤", KeyAction.ToggleFloatingKeyboard,
             iconRes = if (Prefs.floatingKeyboard) R.drawable.ic_tb_dock_to_bottom else R.drawable.ic_tb_pip)
-        // 34 = 符號鍵盤（直接切換至 #+= 符號頁，再按一次切回原頁）
-        34 -> Item(id, "#+=", "符號鍵盤", KeyAction.ToggleToolbarPage(KeyboardView.PageKind.SYMBOLS), iconRes = R.drawable.ic_tb_data_object)
+        // 34 = 符號鍵盤（預設顯示頂部含數字列的常用符號頁，頁內可再點 #+= 切至進階符號頁，再按一次 {} 切回原頁）
+        34 -> Item(id, "#+=", "符號鍵盤", KeyAction.ToggleToolbarPage(KeyboardView.PageKind.NUMBERS), iconRes = R.drawable.ic_tb_data_object)
         // 35 = 切換輸入法（地球圖示，切換至下一個系統輸入法或開啟選單）
         35 -> Item(id, "🌐", "切換輸入法", KeyAction.Globe, iconRes = R.drawable.ic_tb_globe)
         else -> null
